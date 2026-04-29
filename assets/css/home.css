@@ -1,0 +1,107 @@
+/* ================================
+   HERO (STYLE STEP N’UP)
+================================ */
+
+.sw-hero {
+    padding: 100px 0;
+    background: linear-gradient(180deg, #eef7ff 0%, #f5faff 100%);
+}
+
+.sw-hero-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+/* LEFT SIDE */
+.sw-hero-left {
+    max-width: 550px;
+}
+
+.sw-badge {
+    display: inline-block;
+    background: #e6edff;
+    color: #5563e6;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    margin-bottom: 20px;
+}
+
+.sw-hero-title {
+    font-size: 54px;
+    font-weight: 800;
+    color: #1a1a2e;
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.sw-hero-title span {
+    color: #6c5ce7;
+}
+
+.sw-hero-sub {
+    font-size: 18px;
+    color: #4b4b63;
+    margin-bottom: 35px;
+    max-width: 480px;
+}
+
+/* BUTTONS */
+.sw-hero-actions {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.sw-btn-large {
+    padding: 14px 32px;
+    font-size: 16px;
+    border-radius: 14px;
+}
+
+.sw-btn-outline {
+    border-radius: 14px;
+}
+
+/* METRICS UNDER TEXT */
+.sw-hero-metrics {
+    display: flex;
+    gap: 30px;
+}
+
+.sw-metric-label {
+    font-size: 12px;
+    color: #7c7ca3;
+    margin-bottom: 2px;
+}
+
+.sw-metric-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+/* RIGHT SIDE IMAGE */
+.sw-hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.sw-hero-card {
+    background: white;
+    padding: 0;
+    border-radius: 22px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.12);
+}
+
+.sw-hero-img {
+    width: 500px;
+    height: auto;
+    display: block;
+    border-radius: 22px;
+}

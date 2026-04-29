@@ -1,0 +1,29 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+error_log
+ShockWave/error_log
+
+# Local database dumps
+*.sql
+*.sqlite
+*.db
+
+# Dependencies / generated folders
+/node_modules/
+/vendor/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Files that may contain local API experiments
+ShockWave/api_chat.php
+ShockWave/app_help_network.php
+ShockWave/test_file.php
